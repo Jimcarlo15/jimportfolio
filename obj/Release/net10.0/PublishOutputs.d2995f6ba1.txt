@@ -1,0 +1,7 @@
+C:\BSIT\jim\jim\jim.exe
+C:\BSIT\jim\jim\appsettings.Development.json
+C:\BSIT\jim\jim\appsettings.json
+C:\BSIT\jim\jim\jim.dll
+C:\BSIT\jim\jim\jim.runtimeconfig.json
+C:\BSIT\jim\jim\jim.pdb
+C:\BSIT\jim\jim\jim.deps.json
